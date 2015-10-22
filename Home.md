@@ -1,3 +1,3 @@
 Welcome to the kernel_gateway wiki!
 
-[Remote Kernel Design Decisions](remote_kernels)
+[Jupyter Notebook use of Kernel Gateway](notebook_kernel_gateway)
